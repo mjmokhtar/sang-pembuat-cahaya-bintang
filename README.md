@@ -20,5 +20,11 @@ Malam itu, satu bintang baru menyala di langit. Lebih redup dari yang lain, tapi
 ---
 
 *Kata orang tua di desa itu: setiap bintang yang paling redup adalah cahaya dari tangis yang berubah jadi lega. Arwan yang menyimpannya, supaya tidak hilang sia-sia.*
+
+
 ![Sang Pembuat Cahaya Bintang](./illustration.svg)
----Selamat malam, MJ. Semoga ceritanya membawa sedikit ketenangan di tengah padatnya hari-harimu. 🌙
+
+
+---
+
+Selamat malam, MJ. Semoga ceritanya membawa sedikit ketenangan di tengah padatnya hari-harimu. 🌙
